@@ -1,0 +1,8 @@
+# This project uses only the Python standard library:
+#   tkinter   - bundled with standard Python installs on Windows (python.org installer)
+#   sqlite3   - bundled with Python
+#   hashlib   - bundled with Python
+#
+# No pip packages are required. If you later switch the database engine
+# to MySQL (as the synopsis leaves open), add:
+#   mysql-connector-python
